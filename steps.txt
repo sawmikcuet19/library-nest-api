@@ -1,0 +1,15 @@
+pnpm add @nestjs/mongoose mongoose
+
+pnpm add --save @nestjs/config
+
+pnpm add --save @nestjs/passport passport passport-local
+
+pnpm add --save-dev @types/passport-local
+
+pnpm add --save @nestjs/jwt
+
+pnpm add class-validator class-transformer
+
+pnpm add -D @types/express-serve-static-core
+
+pnpm add helmet
